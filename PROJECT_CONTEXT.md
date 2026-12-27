@@ -1,8 +1,8 @@
 # Konteks Project
 
 ## Status
-- Stage 0 disetujui. M1.1: 1.1a selesai; 1.1b (skema v1, repository, unit test) menunggu uji pengguna.
-- Berikutnya: 1.1c (Project, poster, Dashboard), 1.1d (backup, restore). Branch: m1.1-fondasi.
+- Stage 0 disetujui. M1.1: 1.1a, 1.1b selesai; 1.1c (Dashboard, project, poster) menunggu uji pengguna.
+- Berikutnya: 1.1d (backup, restore). Branch: m1.1-fondasi.
 - Setelah M1.1: P1 (prototipe editor), lalu M1.2.
 
 ## Keputusan
