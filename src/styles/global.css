@@ -1,0 +1,7 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.6 var(--font-ui); }
+h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 12px; }
+p { max-width: 65ch; color: var(--muted); }
+a { color: var(--daylight); }
+:focus-visible { outline: 2px solid var(--tungsten); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
