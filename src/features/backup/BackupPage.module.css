@@ -1,0 +1,7 @@
+.page { max-width: 720px; }
+.page section { display: grid; gap: 12px; padding: 16px 0 24px; border-top: 1px solid var(--line); }
+.page h2 { margin: 0; font-size: 1.15rem; }
+.page ul { list-style: none; padding: 0; margin: 0; }
+.page li { display: grid; gap: 4px; padding: 8px 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.warn { color: var(--tungsten); }
+.check { display: flex; gap: 8px; }
