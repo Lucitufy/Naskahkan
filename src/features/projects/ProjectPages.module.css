@@ -1,0 +1,14 @@
+.form { display: grid; gap: 16px; max-width: 720px; }
+.row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 12px; }
+.error { color: var(--danger); }
+.poster { width: 160px; aspect-ratio: 2 / 3; object-fit: cover; border: 1px solid var(--line); border-radius: var(--radius); display: grid; place-items: center; color: var(--muted); font-size: 0.8rem; }
+.detail { display: flex; flex-wrap: wrap; gap: 32px; }
+.detail > div:last-of-type { flex: 1 1 280px; min-width: 0; overflow-wrap: anywhere; }
+.meta { display: grid; grid-template-columns: max-content 1fr; gap: 4px 24px; }
+.meta dt { color: var(--muted); }
+.meta dd { margin: 0; }
+.synopsis { white-space: pre-wrap; }
+.dialog { background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius); max-width: min(440px, 92vw); }
+.dialog::backdrop { background: rgb(0 0 0 / 0.7); }
+.dialog input { width: 100%; }
